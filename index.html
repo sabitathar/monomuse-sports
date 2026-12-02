@@ -1,1 +1,18 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sabit SSC Learning App</title>
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#102B50">
+</head>
+<body>
+  <h2>Sabit SSC Learning App</h2>
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("./sw.js");
+    }
+  </script>
+</body>
+</html>
